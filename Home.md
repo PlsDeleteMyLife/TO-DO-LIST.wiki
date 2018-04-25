@@ -5,4 +5,4 @@
 ### Работают над созданием:                                                                                                               
 [Рещиков Антон](https://github.com/PlsDeleteMyLife)- ИП-712;                                                                                             
 [Мельников Никита](https://github.com/Nikita-Melnikov) - ИП-712;                                                                                             
-[Газитдинов Тимэкс](https://github.com/TimaFromSibGUCCI) - ИП-712.
+[Газитдинов Тимур](https://github.com/TimaFromSibGUCCI) - ИП-712.
