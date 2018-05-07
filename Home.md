@@ -7,4 +7,4 @@
 [Мельников Никита](https://github.com/Nikita-Melnikov) - ИП-712;                                                                                             
 [Газитдинов Тимур](https://github.com/TimaFromSibGUCCI) - ИП-712.
 
-![](https://vk.com/psinelubyattoksin?z=photo-72495085_456270562%2Fwall93349299_1967)
+![](https://pp.userapi.com/c824409/v824409602/12a902/_xAbxdiqx7w.jpg)
